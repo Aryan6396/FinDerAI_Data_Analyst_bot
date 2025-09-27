@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+sqlalchemy
+python-multipart
+requests
+openai
+orjson
+pymongo
+motor
+python-dotenv
+boto3
+bcrypt
+PyJWT
+email-validator
+openpyxl
